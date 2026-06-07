@@ -1,0 +1,35 @@
+import { AppBar, Toolbar, Button, Typography } from "@mui/material";
+import { Link } from "react-router-dom";
+
+function Navbar() {
+  return (
+    <AppBar position="static">
+      <Toolbar>
+        <Typography
+          variant="h6"
+          sx={{ flexGrow: 1 }}
+        >
+          Notification Dashboard
+        </Typography>
+
+        <Button
+          color="inherit"
+          component={Link}
+          to="/"
+        >
+          All Notifications
+        </Button>
+
+        <Button
+          color="inherit"
+          component={Link}
+          to="/priority"
+        >
+          Priority Notifications
+        </Button>
+      </Toolbar>
+    </AppBar>
+  );
+}
+
+export default Navbar;
